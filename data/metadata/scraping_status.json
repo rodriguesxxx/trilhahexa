@@ -1,0 +1,260 @@
+{
+  "status": "ok",
+  "primary_source": "Wikipedia 2026 FIFA World Cup group, knockout and squads pages",
+  "started_at": "2026-06-27T22:57:04.122351+00:00",
+  "updated_at": "2026-06-27T22:57:19.777666+00:00",
+  "last_successful_sync": "2026-06-27T22:57:19.777710+00:00",
+  "datasets": [
+    {
+      "dataset": "standings",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/standings.parquet",
+      "rows": 48
+    },
+    {
+      "dataset": "matches",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/matches.parquet",
+      "rows": 72
+    },
+    {
+      "dataset": "knockout_matches",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/knockout_matches.parquet",
+      "rows": 32
+    },
+    {
+      "dataset": "players",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/players.parquet",
+      "rows": 1248
+    },
+    {
+      "dataset": "teams",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/teams.parquet",
+      "rows": 48
+    },
+    {
+      "dataset": "group_summary",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/group_summary.parquet",
+      "rows": 12
+    },
+    {
+      "dataset": "brazil_matches",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/brazil_matches.parquet",
+      "rows": 3
+    },
+    {
+      "dataset": "chart_metrics",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/chart_metrics.parquet",
+      "rows": 48
+    },
+    {
+      "dataset": "team_matches",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/team_matches.parquet",
+      "rows": 144
+    },
+    {
+      "dataset": "team_result_summary",
+      "status": "saved",
+      "format": "parquet",
+      "path": "data/processed/team_result_summary.parquet",
+      "rows": 48
+    }
+  ],
+  "pages": [
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_A",
+      "group": "A",
+      "cache_file": "data/raw/scraping/html/group_a.html",
+      "scraped_at": "2026-06-27T22:57:04.125673+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_B",
+      "group": "B",
+      "cache_file": "data/raw/scraping/html/group_b.html",
+      "scraped_at": "2026-06-27T22:57:04.686659+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_C",
+      "group": "C",
+      "cache_file": "data/raw/scraping/html/group_c.html",
+      "scraped_at": "2026-06-27T22:57:05.235720+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_D",
+      "group": "D",
+      "cache_file": "data/raw/scraping/html/group_d.html",
+      "scraped_at": "2026-06-27T22:57:05.754674+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_E",
+      "group": "E",
+      "cache_file": "data/raw/scraping/html/group_e.html",
+      "scraped_at": "2026-06-27T22:57:06.412863+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_F",
+      "group": "F",
+      "cache_file": "data/raw/scraping/html/group_f.html",
+      "scraped_at": "2026-06-27T22:57:06.903658+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G",
+      "group": "G",
+      "cache_file": "data/raw/scraping/html/group_g.html",
+      "scraped_at": "2026-06-27T22:57:07.417783+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H",
+      "group": "H",
+      "cache_file": "data/raw/scraping/html/group_h.html",
+      "scraped_at": "2026-06-27T22:57:07.917979+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I",
+      "group": "I",
+      "cache_file": "data/raw/scraping/html/group_i.html",
+      "scraped_at": "2026-06-27T22:57:08.414549+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J",
+      "group": "J",
+      "cache_file": "data/raw/scraping/html/group_j.html",
+      "scraped_at": "2026-06-27T22:57:08.910807+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K",
+      "group": "K",
+      "cache_file": "data/raw/scraping/html/group_k.html",
+      "scraped_at": "2026-06-27T22:57:09.332442+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L",
+      "group": "L",
+      "cache_file": "data/raw/scraping/html/group_l.html",
+      "scraped_at": "2026-06-27T22:57:09.992683+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "standings_detected": true,
+      "matches_detected": true,
+      "standings_rows": 4,
+      "matches_rows": 6,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage",
+      "kind": "knockout",
+      "cache_file": "data/raw/scraping/html/knockout.html",
+      "scraped_at": "2026-06-27T22:57:10.443703+00:00",
+      "status_code": 200,
+      "from_cache": true,
+      "matches_detected": true,
+      "matches_rows": 32,
+      "warnings": []
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads",
+      "kind": "squads",
+      "cache_file": "data/raw/scraping/html/squads.html",
+      "scraped_at": "2026-06-27T22:57:17.162152+00:00",
+      "status_code": 200,
+      "from_cache": false,
+      "players_detected": true,
+      "players_rows": 1248,
+      "teams_detected": 48,
+      "warnings": []
+    }
+  ]
+}
