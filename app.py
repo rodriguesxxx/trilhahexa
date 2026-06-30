@@ -19,11 +19,11 @@ st.set_page_config(
 load_css()
 
 PAGES = {
+    "Brasil": brazil_path.render,
     "Análises": analytics.render,
     "Grupos": groups.render,
-    "Jogos": matches.render,
-    "Brasil": brazil_path.render,
     "Chaveamento": bracket.render,
+    "Histórico Jogos": matches.render,
     "Jogadores": players.render,
 }
 

@@ -1,98 +1,98 @@
 {
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_A": {
     "cache_file": "data/raw/scraping/html/group_a.html",
-    "last_fetch": "2026-06-27T20:53:13.708832+00:00",
+    "last_fetch": "2026-06-28T17:54:16.192485+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_B": {
     "cache_file": "data/raw/scraping/html/group_b.html",
-    "last_fetch": "2026-06-27T20:53:14.731633+00:00",
+    "last_fetch": "2026-06-28T17:54:17.571255+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_C": {
     "cache_file": "data/raw/scraping/html/group_c.html",
-    "last_fetch": "2026-06-27T20:53:15.393155+00:00",
+    "last_fetch": "2026-06-28T17:54:18.060259+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_D": {
     "cache_file": "data/raw/scraping/html/group_d.html",
-    "last_fetch": "2026-06-27T20:53:16.399652+00:00",
+    "last_fetch": "2026-06-28T17:54:19.595013+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_E": {
     "cache_file": "data/raw/scraping/html/group_e.html",
-    "last_fetch": "2026-06-27T20:53:17.386095+00:00",
+    "last_fetch": "2026-06-28T17:54:20.147527+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_F": {
     "cache_file": "data/raw/scraping/html/group_f.html",
-    "last_fetch": "2026-06-27T20:53:18.391298+00:00",
+    "last_fetch": "2026-06-28T17:54:21.163665+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_G": {
     "cache_file": "data/raw/scraping/html/group_g.html",
-    "last_fetch": "2026-06-27T20:53:19.387002+00:00",
+    "last_fetch": "2026-06-28T17:54:22.163022+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_H": {
     "cache_file": "data/raw/scraping/html/group_h.html",
-    "last_fetch": "2026-06-27T20:53:20.383929+00:00",
+    "last_fetch": "2026-06-28T17:54:23.164078+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_I": {
     "cache_file": "data/raw/scraping/html/group_i.html",
-    "last_fetch": "2026-06-27T20:53:21.393416+00:00",
+    "last_fetch": "2026-06-28T17:54:24.161773+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_J": {
     "cache_file": "data/raw/scraping/html/group_j.html",
-    "last_fetch": "2026-06-27T20:53:22.387094+00:00",
+    "last_fetch": "2026-06-28T17:54:25.625287+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_K": {
     "cache_file": "data/raw/scraping/html/group_k.html",
-    "last_fetch": "2026-06-27T20:53:23.387215+00:00",
+    "last_fetch": "2026-06-28T17:54:26.220597+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_Group_L": {
     "cache_file": "data/raw/scraping/html/group_l.html",
-    "last_fetch": "2026-06-27T20:53:24.383865+00:00",
+    "last_fetch": "2026-06-28T17:54:27.233256+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_knockout_stage": {
     "cache_file": "data/raw/scraping/html/knockout.html",
-    "last_fetch": "2026-06-27T22:15:39.752155+00:00",
+    "last_fetch": "2026-06-28T17:54:28.231283+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
   },
   "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup_squads": {
     "cache_file": "data/raw/scraping/html/squads.html",
-    "last_fetch": "2026-06-27T22:57:17.160653+00:00",
+    "last_fetch": "2026-06-28T17:54:29.291048+00:00",
     "ttl_hours": 6,
     "status_code": 200,
     "is_valid": true
